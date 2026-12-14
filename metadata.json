@@ -1,0 +1,6 @@
+{
+  "name": "Surgical PPTX Studio",
+  "description": "Multimodal OpenXML AST studio for surgical PowerPoint (.pptx) editing via text, live voice, audio files, and AI image generation with zero layout or theme corruption.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
